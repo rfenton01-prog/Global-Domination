@@ -174,7 +174,7 @@ function render() {
           ${bots.map((bot, i) => `
             <div class="bot-row ${i === 0 ? 'leader' : ''}">
               <span class="rank">${i + 1}</span>
-              <span class="bot-avatar ${bot.tag.toLower()}">${bot.tag.slice(0,1)}</span>
+              <span class="bot-avatar ${bot.tag.toLowerCase()}">${bot.tag.slice(0,1)}</span>
               <div class="bot-name"><strong>${bot.name}</strong><small>${bot.tag} · ${bot.stance}</small></div>
               <div class="score"><strong>${bot.score}</strong><small class="${bot.change >= 0 ? 'up' : 'down'}">${bot.change >= 0 ? '▲' : '▼'} ${Math.abs(bot.change)}</small></div>
             </div>`).join('')}
